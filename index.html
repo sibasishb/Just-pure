@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2250">
+  <meta name="description" content="Just Pure packaged drinking water in 200ml, 500ml and 1000ml bottles. Pure, hygienically processed and quality assured. Retail, hospitality, event and bulk enquiries.">
+  <meta property="og:title" content="Just Pure — Purity in Every Drop">
+  <meta property="og:description" content="Packaged drinking water in 200ml, 500ml and 1000ml bottles.">
+  <meta property="og:type" content="website">
+  <title>Just Pure — Packaged Drinking Water | Purity in Every Drop</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <style>
+    :root{--blue:#1f6bff;--blue-dark:#1048d8;--navy:#0b2250;--ink:#0c1b36;--muted:#5d6c85;--line:#e3ebf6;--ice:#edf6ff;--paper:#fff;--soft:#f6f9fd;--sky:#7cc4ff;--radius:24px;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}img{display:block;max-width:100%}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+    :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+    .topline{background:var(--navy);color:#dbe8ff;font-size:.78rem;letter-spacing:.04em;text-align:center;padding:8px 14px}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:1.75rem;color:var(--navy);letter-spacing:-.01em}
+    .brand img{width:44px;height:44px}.brand sup{font-size:.45em;font-family:Inter,sans-serif;margin-left:2px}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:.9rem;color:#34404b}
+    .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--blue);border-radius:999px;padding:13px 21px;background:var(--blue);color:#fff;font-weight:650;font-size:.91rem;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+    .btn:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 10px 24px #1f6bff40}
+    .btn.outline{background:transparent;color:var(--ink);border-color:#c5d2e6}.btn.outline:hover{border-color:var(--blue);color:var(--blue);box-shadow:none}
+    .menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font-size:1.2rem;cursor:pointer}
+    .hero{overflow:hidden;background:linear-gradient(135deg,#e6f2ff 0%,#fff 58%,#eaf3ff 100%);padding:78px 0 64px;position:relative}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid #cfe2f7;border-radius:50%;right:-160px;top:-210px;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:56px;position:relative}
+    .eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:0 0 16px}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(3.2rem,7vw,6rem);line-height:.98;letter-spacing:-.06em;margin-bottom:24px;font-weight:780;color:var(--navy)}
+    h1 span{color:var(--blue)}.lead{font-size:1.1rem;color:var(--muted);max-width:510px;margin-bottom:28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .microproof{display:flex;gap:18px;flex-wrap:wrap;margin-top:31px;color:#4d5b71;font-size:.82rem}
+    .microproof span:before{content:"✓";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#dff0ff;color:var(--blue);font-weight:800;margin-right:7px}
+    .hero-visual{min-height:500px;display:grid;place-items:center;position:relative}
+    .hero-orb{position:absolute;width:min(430px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#dcecff 55%,#c4dcf8 100%);box-shadow:inset 0 0 0 1px #c9def5}
+    .hero-bottle{position:relative;z-index:1;height:min(470px,92%);width:auto;object-fit:contain;filter:drop-shadow(0 24px 25px #0b225030);animation:float 5s ease-in-out infinite}
+    .stamp{position:absolute;right:0;bottom:46px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 12px 36px #0b225014;font-size:.8rem;color:var(--muted);z-index:2}
+    .stamp strong{display:block;color:var(--ink);font-size:1rem}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+    section{padding:88px 0}.section-head{max-width:690px;margin-bottom:36px}.section-head.center{text-align:center;margin-inline:auto}
+    .section-head h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.08;letter-spacing:-.05em;margin-bottom:15px;color:var(--navy)}
+    .section-head p{color:var(--muted);font-size:1.02rem;margin-bottom:0}.section-head h2 em{font-style:normal;color:var(--blue)}
+    .product-section{background:linear-gradient(180deg,#f2f8ff 0%,#fff 100%)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .product-card{border:1px solid var(--line);border-radius:26px;background:#fff;overflow:hidden;box-shadow:0 12px 34px #0b225010;transition:transform .25s,box-shadow .25s;position:relative}
+    .product-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px #0b225020}
+    .badge{position:absolute;top:16px;right:16px;z-index:2;background:var(--blue);color:#fff;font-size:.7rem;font-weight:700;padding:4px 11px;border-radius:999px}
+    .product-photo{position:relative;height:360px;padding:22px 18px;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(circle at 50% 42%,#fff 0,#eaf4ff 72%,#dfeefc 100%)}
+    .product-photo::after{content:"";position:absolute;left:50%;bottom:14px;width:46%;height:14px;transform:translateX(-50%);background:radial-gradient(ellipse at center,#0b225030 0,#0b225000 70%)}
+    .product-photo img{position:relative;z-index:1;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 12px #0b225024)}
+    /* same baseline; heights proportional to pack size */
+    .product-card:nth-child(1) .product-photo img{height:64%}
+    .product-card:nth-child(2) .product-photo img{height:82%}
+    .product-card:nth-child(3) .product-photo img{height:100%}
+    .product-info{padding:24px 25px 26px}.product-kicker{font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);margin-bottom:7px}
+    .product-info h3{font-size:1.55rem;letter-spacing:-.04em;margin-bottom:7px;color:var(--navy)}
+    .product-info p{font-size:.9rem;color:var(--muted);margin-bottom:18px;min-height:44px}.product-info .btn{width:100%}
+    .range-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .range-card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;min-height:245px;background:#fff;transition:transform .25s,border-color .25s,box-shadow .25s}
+    .range-card:hover{transform:translateY(-5px);border-color:#a9c8f5;box-shadow:0 18px 44px #0b225014}
+    .range-icon{width:48px;height:48px;border-radius:16px;background:#e6f0ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem;margin-bottom:30px}
+    .range-card h3{font-size:1.22rem;margin-bottom:8px;letter-spacing:-.02em}.range-card p{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+    .arrow{color:var(--blue);font-size:.9rem;font-weight:700}
+    .feature-band{background:linear-gradient(135deg,var(--navy),#0f3b8c);color:#fff;border-radius:32px;padding:clamp(30px,5vw,62px);display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}
+    .feature-band .eyebrow{color:var(--sky)}.feature-band h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.07;letter-spacing:-.05em;margin-bottom:16px}.feature-band p{color:#bcd0ee;max-width:440px}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .feature{border:1px solid #ffffff26;border-radius:18px;padding:20px;background:#ffffff0d}.feature .num{font-size:.76rem;color:var(--sky);font-weight:800;letter-spacing:.12em}.feature h3{font-size:1.02rem;margin:12px 0 5px}.feature p{font-size:.84rem;margin:0;color:#bcd0ee}
+    .quality-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+    .quality{padding:25px;border:1px solid var(--line);border-radius:20px}.quality .symbol{font-size:1.45rem;color:var(--blue);margin-bottom:18px}.quality h3{font-size:1.04rem;margin-bottom:7px}.quality p{font-size:.9rem;color:var(--muted);margin:0}
+    .industries{background:#f2f8ff}.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .industry{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;font-weight:650;font-size:.91rem;display:flex;gap:10px;align-items:center}.industry span{color:var(--blue)}
+    .cta-panel{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#eaf3ff;border:1px solid #cfe2fa;border-radius:28px;padding:clamp(28px,4vw,48px)}
+    .cta-panel h2{font-size:clamp(1.8rem,3.5vw,2.7rem);letter-spacing:-.05em;line-height:1.1;margin-bottom:10px;color:var(--navy)}.cta-panel p{color:var(--muted);margin-bottom:0}
+    .faq-wrap{max-width:800px;margin:auto}
+    details{border-bottom:1px solid var(--line);padding:19px 0}summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:1.3rem;color:var(--blue);font-weight:500}details[open] summary:after{content:"−"}details p{color:var(--muted);margin:12px 32px 0 0;font-size:.94rem}
+    .contact{background:var(--soft)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
+    .contact h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.05em;line-height:1.08;color:var(--navy)}.contact-copy p{color:var(--muted)}
+    .phones{display:grid;gap:10px;margin:22px 0}
+    .phones a{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.2rem;color:var(--navy)}
+    .phones a:hover{color:var(--blue)}.pi{width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:1rem}
+    .contact-method{padding:15px 0;border-bottom:1px solid var(--line)}.contact-method b{display:block}.contact-method span{color:var(--muted);font-size:.9rem}
+    .insta{display:inline-block;margin-top:18px;color:var(--blue);font-weight:650;border-bottom:2px solid currentColor}
+    form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:14px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{font-size:.78rem;font-weight:750;color:#3c4a5e;display:block;margin-bottom:6px}
+    input,select,textarea{width:100%;border:1px solid #d6e0ee;border-radius:12px;padding:12px 13px;background:#fff;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1f6bff1a}textarea{resize:vertical;min-height:100px}
+    .form-help{font-size:.78rem;color:var(--muted);margin:0}.err{color:#c62828;font-size:.85rem;margin:0;min-height:1.1em}
+    footer{background:var(--navy);color:#c6d4ea;padding:44px 0 24px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:32px}
+    footer .brand{color:#fff;margin-bottom:12px}.footer-brand p{font-size:.86rem;color:#9fb2d0;max-width:280px}
+    .footer-links{display:flex;gap:24px;flex-wrap:wrap;font-size:.88rem}.footer-links a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid #ffffff1f;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#8ea2c2;font-size:.77rem}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:45;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20bd68;color:#fff;box-shadow:0 9px 28px #122b1d40;transition:transform .2s}.whatsapp:hover{transform:translateY(-3px)}
+    .whatsapp svg{width:28px;height:28px;fill:#fff}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:900px){.navlinks{gap:16px}.hero-grid{gap:25px}.hero-visual{min-height:410px}.feature-band,.contact-grid{grid-template-columns:1fr}.industry-grid{grid-template-columns:repeat(2,1fr)}.feature-band{gap:24px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.wrap{width:min(var(--max),calc(100% - 32px))}.topline{font-size:.7rem}.nav{height:68px}.brand{font-size:1.5rem}.brand img{width:38px;height:38px}.menu-btn{display:block}
+      .navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0}
+      .nav .nav-cta{padding:10px 14px;font-size:.82rem}.hero{padding:50px 0 30px}.hero-grid{grid-template-columns:1fr;gap:10px}.lead{font-size:1rem}.hero-visual{min-height:360px}.hero-bottle{height:330px}
+      .stamp{right:0;bottom:15px;padding:11px 14px}section{padding:62px 0}.range-grid,.quality-grid,.product-grid{grid-template-columns:1fr}.product-photo{height:340px}.range-card{min-height:auto}.range-icon{margin-bottom:20px}
+      .feature-list,.industry-grid{grid-template-columns:1fr 1fr}.cta-panel{align-items:flex-start;flex-direction:column}.form-row{grid-template-columns:1fr}form{padding:20px}.footer-top{flex-direction:column}.footer-links{gap:16px}}
+    @media(max-width:390px){.nav .nav-cta{display:none}.microproof{gap:10px}.feature-list,.industry-grid{grid-template-columns:1fr}}
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="topline">Pure &amp; Safe · Hygienically Processed · Retail, hospitality &amp; bulk enquiries welcome</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Just Pure home"><img src="./logo.svg" alt=""><span>Just Pure<sup>®</sup></span></a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#products">Products</a><a href="#range">Our range</a><a href="#quality">Our standard</a><a href="#business">Business supply</a><a href="#faq">FAQs</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px">
+        <a class="btn nav-cta" href="#contact">Enquire now <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Just Pure · Packaged Drinking Water</p>
+          <h1>Purity in<br><span>Every Drop.</span></h1>
+          <p class="lead">Clean, hygienically processed and refreshingly natural drinking water, in three convenient bottle sizes for every moment of your day.</p>
+          <div class="actions"><a class="btn" href="#contact">Order / Enquire <span aria-hidden="true">↗</span></a><a class="btn outline" href="#products">View sizes</a></div>
+          <div class="microproof"><span>Pure &amp; Safe</span><span>Hygienically processed</span><span>Quality assured</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-orb"></div>
+          <img class="hero-bottle" src="./just-pure-bottle.webp" alt="Just Pure packaged drinking water bottle" fetchpriority="high">
+          <div class="stamp"><strong>200 · 500 · 1000 ml</strong>Three convenient sizes</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section" id="products">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">The Just Pure range</p>
+          <h2>Find your perfect <em>size.</em></h2>
+          <p>Choose the bottle that fits your moment, from a quick refreshment to a full day's hydration.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-photo"><img src="./200ml.webp" alt="Just Pure 200ml water bottle" loading="lazy"></div>
+            <div class="product-info"><div class="product-kicker">On-the-go refreshment</div><h3>200 ml Bottle</h3><p>A compact size for events, meetings, offices and individual servings.</p><a class="btn" href="#contact" data-sku="200ml">Enquire about 200ml <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card reveal">
+            <span class="badge">Everyday favourite</span>
+            <div class="product-photo"><img src="./500ml.webp" alt="Just Pure 500ml water bottle" loading="lazy"></div>
+            <div class="product-info"><div class="product-kicker">Travel &amp; daily use</div><h3>500 ml Bottle</h3><p>The handy everyday bottle for work, travel, school bags and retail shelves.</p><a class="btn" href="#contact" data-sku="500ml">Enquire about 500ml <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-photo"><img src="./1000ml.webp" alt="Just Pure 1000ml water bottle" loading="lazy"></div>
+            <div class="product-info"><div class="product-kicker">More to enjoy</div><h3>1000 ml Bottle</h3><p>One litre for longer days, family tables, journeys and shared use.</p><a class="btn" href="#contact" data-sku="1000ml">Enquire about 1000ml <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="range">
+      <div class="wrap">
+        <div class="section-head reveal"><p class="eyebrow">Made for your moment</p><h2>One brand. <em>Many occasions.</em></h2><p>From a single bottle to a large gathering, tell us what you need and we'll help you find the right supply option.</p></div>
+        <div class="range-grid">
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">↗</div><h3>Everyday retail</h3><p>For neighbourhood stores, convenience shops and customers on the move.</p><a class="arrow" href="#contact" data-interest="Retail order">Enquire about retail supply ↗</a></article>
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">✦</div><h3>Events &amp; hospitality</h3><p>For hotels, restaurants, cafés, meetings, celebrations and guest experiences.</p><a class="arrow" href="#contact" data-interest="Events / hospitality">Plan your supply ↗</a></article>
+          <article class="range-card reveal"><div class="range-icon" aria-hidden="true">⇄</div><h3>Bulk &amp; distribution</h3><p>For businesses and prospective partners looking to discuss volume requirements.</p><a class="arrow" href="#contact" data-interest="Wholesale / distribution">Discuss a partnership ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality" style="padding-top:0">
+      <div class="wrap">
+        <div class="feature-band reveal">
+          <div><p class="eyebrow">Our standard</p><h2>Water you can trust, in every bottle.</h2><p>Just Pure is built on one simple idea: drinking water should be clean, safe and honest. Every bottle is meant to taste as fresh as it looks.</p><a class="btn" href="#products" style="background:#fff;color:var(--navy);border-color:#fff">Explore bottle sizes <span aria-hidden="true">↗</span></a></div>
+          <div class="feature-list">
+            <article class="feature"><span class="num">01 / SAFE</span><h3>Pure &amp; Safe</h3><p>Water you can drink with confidence, every time.</p></article>
+            <article class="feature"><span class="num">02 / CLEAN</span><h3>Hygienically Processed</h3><p>Handled with care from source to sealed bottle.</p></article>
+            <article class="feature"><span class="num">03 / FRESH</span><h3>Refreshing &amp; Natural</h3><p>A crisp, clean taste that keeps you refreshed.</p></article>
+            <article class="feature"><span class="num">04 / TRUST</span><h3>Quality Assured</h3><p>Consistent standards, bottle after bottle.</p></article>
+          </div>
+        </div>
+        <div class="quality-grid">
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">◉</div><h3>Sealed for freshness</h3><p>Every bottle is capped and sealed so it reaches you clean.</p></article>
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">◇</div><h3>Three practical sizes</h3><p>200 ml, 500 ml and 1000 ml to suit every use and occasion.</p></article>
+          <article class="quality reveal"><div class="symbol" aria-hidden="true">↗</div><h3>Responsive service</h3><p>Call or message us directly for availability, orders and partnerships.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="industries" id="business">
+      <div class="wrap">
+        <div class="section-head center reveal"><p class="eyebrow">Business supply</p><h2>For businesses that keep people <em>refreshed.</em></h2><p>Tell us your location, expected volume and timeline so we can discuss the right arrangement.</p></div>
+        <div class="industry-grid">
+          <div class="industry reveal"><span>✦</span> Hotels &amp; resorts</div><div class="industry reveal"><span>✦</span> Restaurants &amp; cafés</div>
+          <div class="industry reveal"><span>✦</span> Events &amp; caterers</div><div class="industry reveal"><span>✦</span> Offices &amp; workplaces</div>
+          <div class="industry reveal"><span>✦</span> Retail stores</div><div class="industry reveal"><span>✦</span> Distributors</div>
+          <div class="industry reveal"><span>✦</span> Institutions</div><div class="industry reveal"><span>✦</span> Corporate orders</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta-panel reveal"><div><p class="eyebrow">Let's talk supply</p><h2>Have a requirement?<br>Let's make it simple.</h2><p>Retail order, bulk enquiry or distribution opportunity. Send us the details.</p></div><a class="btn" href="#contact">Start an enquiry <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq-wrap">
+        <div class="section-head reveal"><p class="eyebrow">FAQs</p><h2>Good to know.</h2><p>Quick answers to common product and business enquiries.</p></div>
+        <details class="reveal"><summary>What bottle sizes are available?</summary><p>Just Pure packaged drinking water comes in 200 ml, 500 ml and 1000 ml bottles.</p></details>
+        <details class="reveal"><summary>How do I place an order or check availability?</summary><p>Call us, or use the enquiry form below with your location, bottle size and approximate quantity. It opens WhatsApp with your message ready to send.</p></details>
+        <details class="reveal"><summary>Do you accept bulk or corporate orders?</summary><p>Yes. Send your expected quantity, delivery location and preferred date and we'll confirm availability and terms.</p></details>
+        <details class="reveal"><summary>Can I become a distributor?</summary><p>Choose "Wholesale / distribution" in the enquiry form and share your operating area and business details.</p></details>
+        <details class="reveal"><summary>Do you supply for events and hospitality?</summary><p>Yes. Our 200 ml and 500 ml bottles are popular for events, meetings and guest service. Share the date and quantity in your enquiry.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">For orders &amp; enquiries</p><h2>Tell us what you need.</h2>
+          <p>Call us directly, or share a few details and continue the conversation on WhatsApp.</p>
+          <div class="phones">
+            <a href="tel:+918010657456"><span class="pi" aria-hidden="true">☎</span> 80106 57456</a>
+            <a href="tel:+918855072732"><span class="pi" aria-hidden="true">☎</span> 88550 72732</a>
+            <!-- Add the third number here:
+            <a href="tel:+91XXXXXXXXXX"><span class="pi" aria-hidden="true">☎</span> XXXXX XXXXX</a> -->
+          </div>
+          <div class="contact-method"><b>Retail &amp; product enquiries</b><span>Pack availability, pricing and delivery areas</span></div>
+          <div class="contact-method"><b>Business enquiries</b><span>Bulk supply, hospitality and distribution</span></div>
+          <a class="insta" href="https://www.instagram.com/just.purewater" target="_blank" rel="noopener">Follow @just.purewater on Instagram</a>
+        </div>
+        <form id="enquiryForm" class="reveal" novalidate>
+          <div class="form-row"><div><label for="name">Your name *</label><input id="name" name="name" placeholder="Full name" required autocomplete="name"></div><div><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="+91" required autocomplete="tel"></div></div>
+          <div class="form-row"><div><label for="type">Enquiry type</label><select id="type" name="type"><option>Retail order</option><option>Wholesale / distribution</option><option>Events / hospitality</option><option>Corporate order</option><option>Other</option></select></div><div><label for="pack">Bottle size</label><input id="pack" name="pack" placeholder="200ml, 500ml, 1000ml"></div></div>
+          <div><label for="location">City / delivery location</label><input id="location" name="location" placeholder="City, state"></div>
+          <div><label for="message">Requirement *</label><textarea id="message" name="message" placeholder="Approx. quantity, date or any other details" required></textarea></div>
+          <p class="err" id="err" role="alert"></p>
+          <button class="btn" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-help">This opens WhatsApp with your message prepared. You can review it before sending.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand"><a class="brand" href="#home"><img src="./logo.svg" alt=""><span>Just Pure<sup>®</sup></span></a><p>Packaged Drinking Water.<br>Purity in Every Drop.™</p></div>
+        <div class="footer-links"><a href="#products">Products</a><a href="#range">Our range</a><a href="#quality">Our standard</a><a href="#business">Business supply</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Just Pure. All rights reserved.</span><span>Purity in Every Drop.</span></div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/918010657456?text=Hi%20Just%20Pure%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener" aria-label="Message Just Pure on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+  </a>
+
+  <script>
+    // WhatsApp number: country code + number, no "+" or spaces. Also update the floating button link above.
+    const WA_NUMBER = "918010657456";
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById("menuBtn"), navlinks = document.getElementById("navlinks");
+    const closeMenu = () => { navlinks.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); menuBtn.textContent = "☰"; };
+    menuBtn.addEventListener("click", () => {
+      const open = navlinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open)); menuBtn.textContent = open ? "×" : "☰";
+    });
+    navlinks.querySelectorAll("a").forEach(a => a.addEventListener("click", closeMenu));
+
+    document.querySelectorAll("[data-sku]").forEach(l => l.addEventListener("click", () => {
+      document.getElementById("pack").value = l.dataset.sku; document.getElementById("type").value = "Retail order";
+    }));
+    document.querySelectorAll("[data-interest]").forEach(l => l.addEventListener("click", () => {
+      document.getElementById("type").value = l.dataset.interest;
+    }));
+
+    const reveals = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); } }), {threshold: .12});
+      reveals.forEach(el => observer.observe(el));
+    } else reveals.forEach(el => el.classList.add("visible"));
+
+    document.getElementById("enquiryForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const get = id => document.getElementById(id).value.trim(), err = document.getElementById("err");
+      if (!get("name") || get("phone").replace(/\D/g,"").length < 8 || !get("message")) { err.textContent = "Please enter your name, a valid phone number and your requirement."; return; }
+      err.textContent = "";
+      const message = ["Hi Just Pure, I have an enquiry.","Name: " + get("name"),"Phone: " + get("phone"),"Enquiry type: " + get("type"),"Bottle size: " + (get("pack") || "Not specified"),"Location: " + (get("location") || "Not specified"),"Requirement: " + get("message")].join("\n");
+      window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
